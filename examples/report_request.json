@@ -1,0 +1,7 @@
+{
+  "topic": "生成式 AI 在研报内容生产中的应用",
+  "industry": "人工智能",
+  "style": "deep_report",
+  "target_words": 1500,
+  "must_cover": ["RAG", "风格控制", "采纳率", "风险提示"]
+}
